@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Business Name | Mobile Car Detailing</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #0b0f1a; color: #e8ecf5; line-height: 1.6; }
+  a { color: inherit; text-decoration: none; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; position: sticky; top: 0; background: rgba(11,15,26,0.95); z-index: 10; }
+  nav .logo { font-weight: 800; font-size: 1.3rem; letter-spacing: 1px; }
+  nav .logo span { color: #2f7bff; }
+  nav a.btn-small { background: #2f7bff; padding: 10px 20px; border-radius: 8px; font-weight: 600; }
+  .hero { text-align: center; padding: 120px 8% 100px; background: radial-gradient(circle at top, #14213d 0%, #0b0f1a 70%); }
+  .hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 800; }
+  .hero h1 span { color: #2f7bff; }
+  .hero p { margin: 20px auto 35px; max-width: 520px; color: #a9b4cc; font-size: 1.15rem; }
+  .btn { display: inline-block; background: #2f7bff; color: #fff; padding: 16px 38px; border-radius: 10px; font-weight: 700; font-size: 1.05rem; border: none; cursor: pointer; }
+  .btn:hover { background: #4a8dff; }
+  section { padding: 80px 8%; }
+  h2 { text-align: center; font-size: 2.2rem; margin-bottom: 50px; }
+  .packages { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 28px; max-width: 1000px; margin: 0 auto; }
+  .card { background: #131a2b; border: 1px solid #1f2a44; border-radius: 16px; padding: 38px 30px; text-align: center; }
+  .card.featured { border-color: #2f7bff; box-shadow: 0 0 30px rgba(47,123,255,0.25); }
+  .card h3 { font-size: 1.4rem; margin-bottom: 10px; }
+  .price { font-size: 3rem; font-weight: 800; color: #2f7bff; margin: 12px 0; }
+  .card ul { list-style: none; color: #a9b4cc; margin-top: 15px; }
+  .card li { padding: 6px 0; }
+  .badge { display: inline-block; background: #2f7bff; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 4px 12px; border-radius: 20px; margin-bottom: 12px; }
+  .note { text-align: center; color: #8793ad; max-width: 650px; margin: 35px auto 0; font-size: 0.95rem; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; max-width: 1000px; margin: 0 auto; }
+  .photo { background: #1a2338; border: 2px dashed #2a3858; border-radius: 14px; height: 220px; display: flex; align-items: center; justify-content: center; color: #6b7a99; font-weight: 600; }
+  .contact { background: #0f1526; }
+  form { max-width: 500px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+  input, select, textarea { padding: 14px; border-radius: 10px; border: 1px solid #1f2a44; background: #131a2b; color: #e8ecf5; font-size: 1rem; font-family: inherit; }
+  .phone { text-align: center; margin-top: 30px; font-size: 1.2rem; }
+  .phone strong { color: #2f7bff; }
+  footer { text-align: center; padding: 30px; color: #6b7a99; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">YOUR<span>BUSINESS</span></div>
+  <a href="#contact" class="btn-small">Book Now</a>
+</nav>
+
+<div class="hero">
+  <h1>Mobile Car Detailing, <span>Done Right.</span></h1>
+  <p>We come to you. Spotless inside and out, with no trip to the car wash.</p>
+  <a href="#contact" class="btn">Book Now</a>
+</div>
+
+<section id="pricing">
+  <h2>Our Packages</h2>
+  <div class="packages">
+    <div class="card">
+      <h3>Exterior Wash</h3>
+      <div class="price">$35</div>
+      <ul>
+        <li>Hand wash and dry</li>
+        <li>Wheels and tires cleaned</li>
+        <li>Windows streak-free</li>
+      </ul>
+    </div>
+    <div class="card featured">
+      <span class="badge">BEST VALUE</span>
+      <h3>Full Detail</h3>
+      <div class="price">$85</div>
+      <ul>
+        <li>Complete exterior wash</li>
+        <li>Complete interior clean</li>
+        <li>Free tire shine</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Interior Clean</h3>
+      <div class="price">$60</div>
+      <ul>
+        <li>Full vacuum</li>
+        <li>Dash, doors and console wiped</li>
+        <li>Interior windows cleaned</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">Prices shown are for standard cars and SUVs. Vans, trucks, and very dirty vehicles are quoted individually.</p>
+</section>
+
+<section id="gallery">
+  <h2>Before &amp; After</h2>
+  <div class="gallery">
+    <div class="photo">Before Photo</div>
+    <div class="photo">After Photo</div>
+    <div class="photo">Before Photo</div>
+    <div class="photo">After Photo</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Book Your Detail</h2>
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <input type="text" name="name" placeholder="Your name" required>
+    <input type="tel" name="phone" placeholder="Phone number" required>
+    <select name="package">
+      <option>Exterior Wash - $35</option>
+      <option>Interior Clean - $60</option>
+      <option>Full Detail - $85</option>
+      <option>Van / Truck (quote)</option>
+    </select>
+    <input type="text" name="vehicle" placeholder="Vehicle (e.g. 2018 Honda CR-V)">
+    <textarea name="message" rows="4" placeholder="Address and anything else we should know"></textarea>
+    <button type="submit" class="btn">Request Booking</button>
+  </form>
+  <p class="phone">Or call or text: <strong>555-123-4567</strong></p>
+</section>
+
+<footer>&copy; 2026 Your Business Name. All rights reserved.</footer>
+
+</body>
+</html>
