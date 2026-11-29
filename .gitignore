@@ -1,0 +1,7 @@
+# Generated for hosting — source of truth is index.html at the repo root
+public/
+.site/
+
+# Local screenshots and download bundles
+screenshots/
+*.zip
